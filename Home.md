@@ -69,6 +69,6 @@ After getting the minimum distance location with the available emergency vehicle
 ![](https://github.com/SSDeepthiKatta/DAA_Project_2017/blob/master/Screenshots/8.JPG)     
   
 **References**  
-[JTable Creation Video](https://www.youtube.com/watch?v=EbL1pj3tOgQ)]   
+[JTable Creation Video](https://www.youtube.com/watch?v=EbL1pj3tOgQ)   
 [StackOverFlow](https://stackoverflow.com/questions/8265307/file-input-for-dijkstras-algorithm)   
 [GeekForGeeks](http://www.geeksforgeeks.org/)  

@@ -1,19 +1,5 @@
 **Welcome to the DAA_Project_2017 wiki!!!**  
  
-**TEAM MEMBERS:**
-
-SATYA SAI DEEPTHI KATTA
-
-PRANATHI GOPIDI
-
-RAKESH REDDY PALLEPATI
-
-SANDEEP PABOLU
-
-AKHILA KATTA
-
-
-   
 ![](https://github.com/SSDeepthiKatta/DAA_Project_2017/blob/master/Screenshots/Q.1.JPG)    
    
 ![](https://github.com/SSDeepthiKatta/DAA_Project_2017/blob/master/Screenshots/Q.2.JPG)  

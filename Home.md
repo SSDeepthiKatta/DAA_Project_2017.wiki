@@ -33,7 +33,10 @@ The dialogue box is created by importing javax.swing.JOptionPane. The input is g
     
 **Step 3. FINDING SHORTEST PATHS**  
    
-Now the task to find the shortest paths from remaining zip codes available in the locality to the current location.    
+Now the task to find the shortest paths from remaining zip codes available in the locality to the current location.   
+  
+![](https://github.com/SSDeepthiKatta/DAA_Project_2017/blob/master/Screenshots/illustrating%20diagram1.jpg)    
+  
 In order to implement a efficient algorithm, we have used DIJKSTRA’s algorithm which gives the minimum shortest path without leaving any vertex behind. The complexity of Dijkstra’s is very less and the accuracy of the algorithm is highly favorable.    
 We displayed the shortest paths calculated from the given location the all other zip codes available in the locality using Dijkstra’s algorithm in the CONSOLE of Java Eclipse Software.
 Screenshot is provided below.       

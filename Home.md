@@ -67,5 +67,8 @@ To dispatch the vehicle from the nearest location to the given location, minimum
 After getting the minimum distance location with the available emergency vehicle, corresponding vehicle ID emergency vehicle is dispatched to the given location.    
   
 ![](https://github.com/SSDeepthiKatta/DAA_Project_2017/blob/master/Screenshots/8.JPG)     
-
- 
+  
+**References**  
+[https://www.youtube.com/watch?v=EbL1pj3tOgQ](JTables Creation Video)   
+[https://stackoverflow.com/questions/8265307/file-input-for-dijkstras-algorithm](StackOverFlow)  
+[http://www.geeksforgeeks.org/](GeekForGeeks)  
